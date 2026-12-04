@@ -1,6 +1,6 @@
 {
-  "date": "December 03, 2026",
-  "updated_at": "2026-12-03 21:16:50 UTC",
+  "date": "December 04, 2026",
+  "updated_at": "2026-12-04 10:53:04 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -106,13 +106,34 @@
           "name": "CFO Dive",
           "url": "https://www.cfodive.com",
           "lead_story": {
-            "title": "Quote of the week: \u2018This system is called capitalism\u2019",
-            "link": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
-            "summary": "Warren Buffett, the legendary investor who died on Tuesday at the age of 96, shared his views on capitalism in the last shareholder letter he penned.",
-            "image": "https://imgproxy.divecdn.com/mGx0ma_Vbj39ABJozOOoyn4OsPiRVCBzd6gSgpPm1d0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkxNDIzNDIuanBn.webp",
-            "date": "Thu, 03 Dec 2026 14:45:07 -0500"
+            "title": "Fanatics Betting hires ex-Peloton CFO",
+            "link": "https://www.cfodive.com/news/fanatics-betting-hires-ex-peloton-cfo-sports/876369/",
+            "summary": "Liz Coddington said she will join New York City-based sports platform Fanatics on Jan. 1.",
+            "image": "https://imgproxy.divecdn.com/XUmtcLMKawHe9E3HozbbpSfA2QKRow8dLIegEf9CgZQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mYW5hdGljcy53ZWJw.webp",
+            "date": "Thu, 03 Dec 2026 16:31:42 -0500"
           },
           "top_stories": [
+            {
+              "title": "Senators say Huang prioritized Nvidia profit over national security",
+              "link": "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/",
+              "summary": "\u201cYou have proven over and over again that you cannot be trusted to tell the truth,\u201d Sen. Jack Reed, D-R.I., told Nvidia CEO Jensen Huang during a Senate hearing.",
+              "image": "https://imgproxy.divecdn.com/ytywNDqqaRndP8ISaYtgHs4Xi4XblnG3nbc1isbkigk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI2NzEwNTAwLmpwZw==.webp",
+              "date": "Thu, 03 Dec 2026 16:04:37 -0500"
+            },
+            {
+              "title": "AI-related job cuts resurge in November",
+              "link": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+              "summary": "Layoffs tied to AI spiked after three relatively quiet months, amid a growing debate over the technology's impact on the workforce.",
+              "image": "https://imgproxy.divecdn.com/w2ZIEMceafIf-p5jj15_6GkiSIAqIH2GTZpev9vceQ8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy04MTk0NTE2OC5qcGc=.webp",
+              "date": "Thu, 03 Dec 2026 15:13:22 -0500"
+            },
+            {
+              "title": "Quote of the week: \u2018This system is called capitalism\u2019",
+              "link": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
+              "summary": "Warren Buffett, the legendary investor who died on Tuesday at the age of 96, shared his views on capitalism in the last shareholder letter he penned.",
+              "image": "https://imgproxy.divecdn.com/mGx0ma_Vbj39ABJozOOoyn4OsPiRVCBzd6gSgpPm1d0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkxNDIzNDIuanBn.webp",
+              "date": "Thu, 03 Dec 2026 14:45:07 -0500"
+            },
             {
               "title": "EY-Parthenon rolls out AI agents for M&A advisory work",
               "link": "https://www.cfodive.com/news/ey-parthenon-rolls-out-ai-agents-mergers-acquisitions-advisory-work/876224/",
@@ -126,27 +147,6 @@
               "summary": "Anthropic CFO Krishna Rao exercised stock options eight days after the Claude operator went public in a historic debut.",
               "image": "https://imgproxy.divecdn.com/9s4N4aa-Fc7ULlRW1IyFWJHthcbPQaVqHsS_BVr_c8g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA1ODk0MTQ2LmpwZ19yZXNpemUuanBn.webp",
               "date": "Wed, 02 Dec 2026 15:18:08 -0500"
-            },
-            {
-              "title": "Cumberland Farms says ex-Rosen CFO acted alone in crack-fueled fraud",
-              "link": "https://www.cfodive.com/news/cumberland-farms-says-ex-rosen-cfo-acted-alone-crack-fueled-fraud-embezzlement/876195/",
-              "summary": "The convenience retailer said the electrical company lacked safeguards to protect its fuel cards from being used in its rogue CFO\u2019s $4 million embezzlement scheme.",
-              "image": null,
-              "date": "Wed, 02 Dec 2026 14:59:13 -0500"
-            },
-            {
-              "title": "Job openings exceed forecasts, countering fear of \u2018AI Jobspocalypse\u2019",
-              "link": "https://www.cfodive.com/news/job-openings-exceed-forecasts-countering-fear-ai-jobspocalypse-fed-employment/876065/",
-              "summary": "Employers seek \u201cworkers who can use AI to address bread and butter business problems,\u201d according to Bill Adams, chief U.S. economist at Fifth Third Commercial Bank.",
-              "image": "https://imgproxy.divecdn.com/s0ZwDUmYuYfeX56NgGxEsKoSS5G_dW310CU-3OnX0hA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY3MzkzMjM5LmpwZw==.webp",
-              "date": "Tue, 01 Dec 2026 15:50:24 -0500"
-            },
-            {
-              "title": "Nvidia CFO says 10-Q delayed for \u2018more diligence\u2019",
-              "link": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/",
-              "summary": "The delay comes amid leadership turmoil at Nvidia and a reported SEC probe into its accounting practices.",
-              "image": "https://imgproxy.divecdn.com/LNl5_Fhih-m_r_CMH22yYl28L0G-MVNH6R5YWI80aZU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk0NjIzMzk5LmpwZw==.webp",
-              "date": "Tue, 01 Dec 2026 15:18:58 -0500"
             }
           ]
         },
@@ -500,17 +500,31 @@
           "name": "MedTech Dive",
           "url": "https://www.medtechdive.com",
           "lead_story": {
-            "title": "At RSNA, 3 companies highlight AI-generated radiology reports",
-            "link": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
-            "summary": "Aidoc and Radiology Partners shared study results at the prominent radiology conference, while Harrison.ai said it received breakthrough designation for a tool that can generate draft reports from images.",
-            "image": "https://imgproxy.divecdn.com/HTplbbStIyBMdG6Esr8RPpL8neEzBluNGUR7X1RB95g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9SU05BXzIwMjYuSlBH.webp",
-            "date": "Thu, 03 Dec 2026 11:05:59 -0500"
+            "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+            "link": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+            "summary": "The continuous glucose monitor coverage proposal is more restrictive than investors had hoped, analysts wrote, leading to a selloff of Dexcom and Abbott stocks.",
+            "image": "https://imgproxy.divecdn.com/BmE9ItavOTNSO-kMd9Dg7VvyW5oJlTnTvFTTtUz7yks/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUFA4MEVNLmpwZw==.webp",
+            "date": "Thu, 03 Dec 2026 16:00:33 -0500"
           },
           "top_stories": [
             {
+              "title": "FDA must keep pace with \u2018revolutionary\u2019 robotic tech, CDRH director says",
+              "link": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+              "summary": "Autonomous and remotely operated robots could bring surgical expertise to rural and underserved U.S. communities, Dr. Michelle Tarver said at an FDA workshop on the risks and benefits of the devices.",
+              "image": null,
+              "date": "Thu, 03 Dec 2026 15:27:41 -0500"
+            },
+            {
+              "title": "At RSNA, 3 companies highlight AI-generated radiology reports",
+              "link": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+              "summary": "Aidoc and Radiology Partners shared study results at the prominent radiology conference, while Harrison.ai said it received breakthrough designation for a tool that can generate draft reports from images.",
+              "image": "https://imgproxy.divecdn.com/HTplbbStIyBMdG6Esr8RPpL8neEzBluNGUR7X1RB95g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9SU05BXzIwMjYuSlBH.webp",
+              "date": "Thu, 03 Dec 2026 11:05:59 -0500"
+            },
+            {
               "title": "VDyne raises $167M for head-to-head trial against Edwards device",
               "link": "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/",
-              "summary": "The round will support a pivotal trial that is comparing transcatheter tricuspid valve replacement devices from VDyne and Edwards.",
+              "summary": "The round will support a pivotal trial comparing transcatheter tricuspid valve replacement devices from VDyne and Edwards.",
               "image": null,
               "date": "Thu, 03 Dec 2026 10:00:00 -0500"
             },
@@ -527,20 +541,6 @@
               "summary": "A successor to Abbott\u2019s Amplatzer Amulet, the device will compete with Boston Scientific\u2019s Watchman for a market that has faced challenges in recent quarters.",
               "image": "https://imgproxy.divecdn.com/otXKWk5IW410v1ZEZBVedv94wFthlU3Q4SfgVjYEJaQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XQkE4ODEuanBn.webp",
               "date": "Wed, 02 Dec 2026 02:52:04 -0500"
-            },
-            {
-              "title": "Labcorp inks deal to buy select assets of Mako Medical",
-              "link": "https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
-              "summary": "The deal positions Labcorp to combine Mako\u2019s laboratory services and customer relationships with its national scale.",
-              "image": "https://imgproxy.divecdn.com/mM_n5_-4e8LnrXyEoiiPA1gOKWBOBAeHRUvAX6ZEX2A/g:nowe:0:0/c:1500:847/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQyODUzODY4LmpwZw==.webp",
-              "date": "Tue, 01 Dec 2026 15:59:00 -0500"
-            },
-            {
-              "title": "Medtronic gains FDA nod for renal denervation wrist access",
-              "link": "https://www.medtechdive.com/news/medtronic-gains-fda-nod-for-renal-denervation-wrist-access/876069/",
-              "summary": "With more cardiology procedures using a radial artery approach, the Spyral+ catheter offers a new tool to support expansion of Medtronic\u2019s blood pressure treatment.",
-              "image": "https://imgproxy.divecdn.com/_1cebHGjIUJBOGLx_5Bu8Ko4KoNlfYLcd5Wq0CMhMfY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjI3NzEwNTU1X2FzUm5RNnkuanBn.webp",
-              "date": "Tue, 01 Dec 2026 15:58:05 -0500"
             }
           ]
         },
@@ -849,13 +849,6 @@
           },
           "top_stories": [
             {
-              "title": "Amcor pursues innovation for compostable closures",
-              "link": "https://www.packagingdive.com/news/amcor-fluidsolids-compostable-rigid-packaging-injection-molding/876071/",
-              "summary": "Even though Amcor remains very selective about compostable applications in its portfolio, and wants dual optionality for recycling, the company is emphasizing the potential for scaling via standard injection-molding equi...",
-              "image": null,
-              "date": "Thu, 03 Dec 2026 11:00:00 -0500"
-            },
-            {
               "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
               "link": "https://www.packagingdive.com/news/target-new-york-attorney-general-agreement-plastic-bags/876113/",
               "summary": "A New York attorney general investigation found \u201cwidespread violations\u201d of the state\u2019s six-year-old plastic carryout bags ban. The retailer agreed to lower plastic in store-brand packaging by 4,000 metric tons in the nex...",
@@ -882,6 +875,13 @@
               "summary": "The latest phase of the Global Commitment emphasizes cutting virgin plastic but encourages independent targets. The group hopes simplified reporting requirements and alignment to regulatory frameworks will spur participa...",
               "image": "https://imgproxy.divecdn.com/zdBf18TPo8-XlBmz_3RYIgpAjT7xnKaNmVwWnCHdCK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDEyMDE4NDUuanBn.webp",
               "date": "Tue, 01 Dec 2026 12:00:00 -0500"
+            },
+            {
+              "title": "CalRecycle\u00a0further delays compostables law, BPI announces",
+              "link": "https://www.packagingdive.com/news/california-compostables-law-extension-2028-ab1201-bpi/875838/",
+              "summary": "In a letter to the standards group, CalRecycle Director Zoe Heller acknowledged USDA\u2019s advanced notice of proposed rulemaking and a desire to prevent market disruption and consumer confusion.",
+              "image": null,
+              "date": "Mon, 30 Nov 2026 11:00:00 -0500"
             }
           ]
         }
@@ -950,7 +950,7 @@
           },
           "top_stories": [
             {
-              "title": "US Steel challenges Pennsylvania County\u2019s $2.4M emissions fine",
+              "title": "US Steel challenges Pennsylvania county\u2019s $2.4M emissions fine",
               "link": "https://www.manufacturingdive.com/news/us-steel-appeals-2m-emissions-fine-allegheny-county-pennsylvania/876275/",
               "summary": "The steelmaker objected to the order, arguing there were calculation errors, excessive penalties and inaccurate evaluations of what happened at the Clairton Works plant.",
               "image": "https://imgproxy.divecdn.com/QsSOJoCwSqQaSV2utGDCHDe4I50kWFIgNa20k665Pnk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy05MjY0MDI4NzguanBn.webp",
@@ -1038,13 +1038,20 @@
           "name": "WardsAuto",
           "url": "https://www.wardsauto.com",
           "lead_story": {
-            "title": "Volvo Cars sales slide further into the red in latest 3-month period",
-            "link": "https://www.wardsauto.com/news/volvo-cars-sales-slide-further-into-the-red-in-latest-3-month-period/876103/",
-            "summary": "The automaker cites continuing market challenges in the U.S. and China for its global sales slump.",
-            "image": "https://imgproxy.divecdn.com/tzFLjQrYS9gnKZcFvq9wJ0FtXDwSWqjM-JKt5nedomo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Wb2x2b0VYNDBGcm9udGFsMjAyN19tZTlnV2oxLmpwZw==.webp",
-            "date": "Thu, 03 Dec 2026 11:28:00 -0500"
+            "title": "Ford recalls 700,000 Bronco Sport, Escape over exhaust leak concerns",
+            "link": "https://www.wardsauto.com/news/ford-recalls-700000-bronco-sport-escape-over-exhaust-leak-concerns/876330/",
+            "summary": "After two potentially related deaths and thousands of reports from owners, Ford has no fix yet for the issue but advises against prolonged idling.",
+            "image": "https://imgproxy.divecdn.com/lc3_72xkEiYUTaWmlBZzzYgHKu_WZcO1iLGuvoiirrE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jcTVkYW0ud2ViLjEyODAuMTI4MF8zX2h6VExOeFAuanBlZw==.webp",
+            "date": "Thu, 03 Dec 2026 17:05:35 -0500"
           },
           "top_stories": [
+            {
+              "title": "Volvo Cars sales slide further into the red in latest 3-month period",
+              "link": "https://www.wardsauto.com/news/volvo-cars-sales-slide-further-into-the-red-in-latest-3-month-period/876103/",
+              "summary": "The automaker cites continuing market challenges in the U.S. and China for its global sales slump.",
+              "image": "https://imgproxy.divecdn.com/tzFLjQrYS9gnKZcFvq9wJ0FtXDwSWqjM-JKt5nedomo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Wb2x2b0VYNDBGcm9udGFsMjAyN19tZTlnV2oxLmpwZw==.webp",
+              "date": "Thu, 03 Dec 2026 11:28:00 -0500"
+            },
             {
               "title": "Volkswagen, Accenture form AI-focused engineering joint venture",
               "link": "https://www.wardsauto.com/news/volkswagen-accenture-form-ai-focused-engineering-joint-venture/876146/",
@@ -1072,13 +1079,6 @@
               "summary": "The electric vehicle maker said the acquisition of the shuttered factory is an opportunity to develop its automotive business in Mexico, paving the way for further expansion in Latin America.",
               "image": "https://imgproxy.divecdn.com/S82bxx9o8v-oR_RwHmshNhyPAfM6771R05Z2EUE34J8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTItMDFfYXRfNC40NC4xOFBNLnBuZw==.webp",
               "date": "Wed, 02 Dec 2026 11:53:00 -0500"
-            },
-            {
-              "title": "First drive: 2027 BMW M3 prototype points to driving joy beyond power numbers",
-              "link": "https://www.wardsauto.com/news/first-drive-2027-bmw-m3-prototype-points-to-driving-joy-beyond-power-numbe/875941/",
-              "summary": "The first electric M3 will offer a broader range of capabilities than before and some sensory touchstones.",
-              "image": "https://imgproxy.divecdn.com/u7tHVwcDYiIy-FJUCnjVheC-zrq9FzsEGJdjTM0dDgo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ESTI2XzAwMDUwMjkyMS5qcGc=.webp",
-              "date": "Wed, 02 Dec 2026 11:52:00 -0500"
             }
           ]
         }
@@ -1154,13 +1154,6 @@
               "date": "Thu, 03 Dec 2026 10:54:27 -0500"
             },
             {
-              "title": "Security in Richmond, Virginia, facilities would benefit from citywide standards and processes, audit finds",
-              "link": "https://www.facilitiesdive.com/news/security-in-richmond-virginia-facilities-would-benefit-from-citywide-stan/876265/",
-              "summary": "Each city agency manages its own access control, guard staffing and contract administration, the city\u2019s auditor found. The report recommended 10 steps for improvement.",
-              "image": "https://imgproxy.divecdn.com/DRw70SmiWd4xaESkHu2NgmwtkHhAu-qeR_jc5BvBvNg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaXR5X0hhbGxfUmljaG1vbmRfVmlyZ2luaWFfVVNBLmpwZw==.webp",
-              "date": "Thu, 03 Dec 2026 09:54:22 -0500"
-            },
-            {
               "title": "Efforts to prohibit connected vehicles from military properties gain steam",
               "link": "https://www.facilitiesdive.com/news/efforts-to-prohibit-connected-vehicles-from-military-properties-gain-steam/876091/",
               "summary": "Rules South Korea released this week follow efforts by Congress and the Trump administration to tackle security risks the vehicles could pose.",
@@ -1180,6 +1173,13 @@
               "summary": "At one of its sites, the food wholesaler lowered energy use 15% by improving HVAC set points and aligning office schedules with occupancy patterns, among other actions, the company reported.",
               "image": "https://imgproxy.divecdn.com/e1n-v3cAZt8EI0hg0vx2OteMiIHfdXpXAfb1X48YUSs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX1JpdmVyc2lkZV9EQy5qcGc=.webp",
               "date": "Wed, 02 Dec 2026 07:59:00 -0500"
+            },
+            {
+              "title": "Trane launches building controls apprenticeship program",
+              "link": "https://www.facilitiesdive.com/news/trane-launches-building-controls-apprenticeship-program/876001/",
+              "summary": "The curriculum will offer hands-on technical work that is intended to address growing demand for skilled controls technicians, Trane Technologies says.",
+              "image": "https://imgproxy.divecdn.com/GIfvPAdB9s6VJ_5m-1RNB1XppGRfukNgvSCKu1UgTIY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzMzMTUyNDQwLmpwZw==.webp",
+              "date": "Tue, 01 Dec 2026 10:59:52 -0500"
             }
           ]
         },
@@ -1197,16 +1197,9 @@
             {
               "title": "Sheraton Raleigh to convert under Westin brand following renovation",
               "link": "https://www.hoteldive.com/news/sheraton-raleigh-hotel-conversion-renovation-westin-brand/876262/",
-              "summary": "The North Carolina hotel will close for a 12-month repositioning starting in March, catering to both convention and leisure demand upon reopening.",
+              "summary": "The North Carolina hotel will close for a 12-month repositioning starting in March, catering to both convention and leisure demand upon reopening, per owner White Lodging.",
               "image": "https://imgproxy.divecdn.com/yIcT9_R642j32yTfIz4ud6N2s6j6y_oAL7-7uaQY9Eo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS93ZXN0aW4tZW50cmFuY2UuanBlZw==.webp",
               "date": "Thu, 03 Dec 2026 09:45:20 -0500"
-            },
-            {
-              "title": "Flex acquires hospitality payments and booking platform Selfbook",
-              "link": "https://www.hoteldive.com/news/flex-acquires-booking-platform-selfbook/876197/",
-              "summary": "The deal provides Miami-based Flex access to Selfbook\u2019s technology as it aims to bring luxury travel to its banking platform.",
-              "image": null,
-              "date": "Wed, 02 Dec 2026 14:06:51 -0500"
             },
             {
               "title": "Travelers seek \u2018break from the everyday\u2019 on trips in 2027: report",
@@ -1228,6 +1221,13 @@
               "summary": "Americans are expected to travel domestically and prioritize premium lodging next year, giving hotels the opportunity to showcase their distinct value, per SiteMinder.",
               "image": "https://imgproxy.divecdn.com/UIJrFjGKx-CVU9caV8SqMzWS0AsYyRt4DwHv_cWiHvk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQ3MTgwMzA2LmpwZw==.webp",
               "date": "Tue, 01 Dec 2026 09:14:47 -0500"
+            },
+            {
+              "title": "6 notable hotel transactions from November 2026",
+              "link": "https://www.hoteldive.com/news/6-notable-hotel-transactions-from-november-2026/875963/",
+              "summary": "Buyers continued to bet on luxury, while capitalizing on urban markets with major appeal to U.S. travelers.",
+              "image": "https://imgproxy.divecdn.com/xWEzDov5E_RbY1WGFNUA5wbEj4zpMdRdzyklxubbZJ0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JbnRlckNvbnRpbmVudGFsX01pYW1pX3Bob3RvXzMuanBn.webp",
+              "date": "Tue, 01 Dec 2026 09:07:18 -0500"
             }
           ]
         },
@@ -1480,13 +1480,27 @@
           "name": "Higher Ed Dive",
           "url": "https://www.highereddive.com",
           "lead_story": {
-            "title": "Shrinking of Education Department research arm puts mission at risk, GAO says",
-            "link": "https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/",
-            "summary": "The agency cut 90% of its Institute of Education Sciences staff and canceled 108 contracts, according to a report from the government watchdog.",
-            "image": "https://imgproxy.divecdn.com/wHzizIpzObAlTSaTlH71d3Axa_cjK4o8LSP7P-P_AX0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA2MDU1NzYyXzFfR1lveHZhZC5qcGc=.webp",
-            "date": "Wed, 02 Dec 2026 17:56:00 -0500"
+            "title": "University of Arkansas System board green-lights merger plans with National Park College",
+            "link": "https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/",
+            "summary": "NPC would become the system\u2019s 10th two-year college as it expands its higher ed reach across the state through mergers and acquisitions.",
+            "image": null,
+            "date": "Thu, 03 Dec 2026 17:23:00 -0500"
           },
           "top_stories": [
+            {
+              "title": "Nvidia partners with colleges, universities to develop training courses",
+              "link": "https://www.highereddive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876356/",
+              "summary": "The classes aim to train people in trade careers as the company and its suppliers build out the U.S. chip supply chain.",
+              "image": "https://imgproxy.divecdn.com/phg7EBaPF0h_aPMcijbwE4SGCCTdSgga4JRasf84Bj0/g:nowe:0:254/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ESDFMNDQ5NC1IRFItMjAyMjA1MzEtcjQuanBn.webp",
+              "date": "Thu, 03 Dec 2026 17:21:00 -0500"
+            },
+            {
+              "title": "Fitch, Moody\u2019s issue gloomy forecasts for higher ed in 2027",
+              "link": "https://www.highereddive.com/news/fitch-moodys-issue-gloomy-forecasts-for-higher-ed-in-2027/876349/",
+              "summary": "Joining S&P Global Ratings, the two credit ratings agencies cited enrollment troubles, cost increases and other challenges in their outlooks.",
+              "image": "https://imgproxy.divecdn.com/uFvrjn56f0n5Sc19HVAPaH6tAEavqGjOQBJKXHt7qnw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzIwODE5MDk1LmpwZw==.webp",
+              "date": "Thu, 03 Dec 2026 17:20:00 -0500"
+            },
             {
               "title": "Mansfield closure opposed by employee and student assembly",
               "link": "https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/",
@@ -1495,32 +1509,18 @@
               "date": "Wed, 02 Dec 2026 17:56:00 -0500"
             },
             {
+              "title": "Shrinking of Education Department research arm puts mission at risk, GAO says",
+              "link": "https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/",
+              "summary": "The agency cut 90% of its Institute of Education Sciences staff and canceled 108 contracts, according to a report from the government watchdog.",
+              "image": "https://imgproxy.divecdn.com/wHzizIpzObAlTSaTlH71d3Axa_cjK4o8LSP7P-P_AX0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA2MDU1NzYyXzFfR1lveHZhZC5qcGc=.webp",
+              "date": "Wed, 02 Dec 2026 17:56:00 -0500"
+            },
+            {
               "title": "S&P keeps negative outlook for nonprofit colleges in 2027",
               "link": "https://www.highereddive.com/news/sp-keeps-negative-outlook-for-nonprofit-colleges-in-2027/876219/",
               "summary": "The credit ratings agency pointed to a shrinking pool of potential college students, rising operating costs and an uncertain policy landscape.",
               "image": "https://imgproxy.divecdn.com/FPvzPXGF4t-ZmhT8TgWkptaI9x6Y0MeQedvgOiVGQFI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Vbml2ZXJzaXR5X29mX0FsYWJhbWFfY2FtcHVzLmpwZw==.webp",
               "date": "Wed, 02 Dec 2026 17:54:00 -0500"
-            },
-            {
-              "title": "More employers say AI is driving, not reducing, job growth",
-              "link": "https://www.highereddive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/876087/",
-              "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
-              "image": "https://imgproxy.divecdn.com/uXK9RXmPSJxW2I8jiMmMkAIKAfB9ZH7trrqx3FnfSt8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkxMDA2ODM5LmpwZw==.webp",
-              "date": "Wed, 02 Dec 2026 05:00:00 -0500"
-            },
-            {
-              "title": "LSU president threatens legal action if SEC expels the university",
-              "link": "https://www.highereddive.com/news/lsu-president-threatens-legal-action-if-sec-expels-the-university/876082/",
-              "summary": "The athletic conference plans to vote on whether to kick out Louisiana State University after it played a former basketball pro.",
-              "image": "https://imgproxy.divecdn.com/a0saSHOVnu5GCRYjhR0bmlFq1PuW88uCxptq4BmXPU4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2MzMxMjc1LmpwZw==.webp",
-              "date": "Tue, 01 Dec 2026 19:30:00 -0500"
-            },
-            {
-              "title": "Kentucky Democrat seeks repeal of anti-DEI law and protection for race-based scholarships",
-              "link": "https://www.highereddive.com/news/kentucky-democrat-seeks-repeal-of-anti-dei-law-and-protection-for-race-base/876085/",
-              "summary": "Amid a legal battle over a University of Louisville scholarship for Black medical students, a state representative is trying to protect donors\u2019 intentions.",
-              "image": "https://imgproxy.divecdn.com/990dY8xHj1ZF0T1M1qlQiRSGy6gO-WvazxzuLsPwbM8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Vb2ZMMS5qcGc=.webp",
-              "date": "Tue, 01 Dec 2026 18:40:00 -0500"
             }
           ]
         },
@@ -1528,13 +1528,34 @@
           "name": "K-12 Dive",
           "url": "https://www.k12dive.com",
           "lead_story": {
-            "title": "Schools can salvage learning opportunities from food waste, World Wildlife Fund says",
-            "link": "https://www.k12dive.com/news/schools-can-salvage-learning-opportunities-from-food-waste-world-wildlife/876213/",
-            "summary": "The more than 530,000 tons of annual food waste in K-12 are ripe for hands-on STEM lessons in everything from composting projects to district-run farms.",
-            "image": "https://imgproxy.divecdn.com/iaWRQHxOdk9H6ix7UrkUEye6WxpVLadIrrcZpcvV86Y/g:nowe:0:0/c:4032:2277/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQzOTU1NjM0LmpwZw==.webp",
-            "date": "Thu, 03 Dec 2026 05:00:00 -0500"
+            "title": "Test yourself on the past week\u2019s K-12 news",
+            "link": "https://www.k12dive.com/news/pop-quiz-test-k-12-news-december-4-2026/876370/",
+            "summary": "From artificial intelligence controversies to U.S. Supreme Court oral arguments, what did you learn from our recent stories?",
+            "image": null,
+            "date": "Fri, 04 Dec 2026 05:00:00 -0500"
           },
           "top_stories": [
+            {
+              "title": "Boston Public Schools to close 3 schools in 2028",
+              "link": "https://www.k12dive.com/news/boston-public-schools-to-close-3-schools-in-2028/876364/",
+              "summary": "The Massachusetts district aims to close two more schools by 2030 as enrollment dropped nearly 20% between 2017-18 and 2026-27.",
+              "image": "https://imgproxy.divecdn.com/il9lznWf1_StU7oFc0x5Dt_oo1Biavd1D4oVRNAy4Xw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA5MDc0NjUwLmpwZw==.webp",
+              "date": "Fri, 04 Dec 2026 05:00:00 -0500"
+            },
+            {
+              "title": "Judge scraps Justice Department suit over Maine transgender student sports",
+              "link": "https://www.k12dive.com/news/judge-scraps-justice-department-suit-over-maine-transgender-student-sports/876368/",
+              "summary": "The key decision comes as other courts have rejected Trump administration efforts to impose Title IX policy against trans students.",
+              "image": "https://imgproxy.divecdn.com/FQvGQJ8Dr8E6a-y0b5sTk8PrHqTGn1bGK7WZ7eUbPpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxMTE5MDIyLmpwZw==.webp",
+              "date": "Thu, 03 Dec 2026 16:34:04 -0500"
+            },
+            {
+              "title": "Schools can salvage learning opportunities from food waste, World Wildlife Fund says",
+              "link": "https://www.k12dive.com/news/schools-can-salvage-learning-opportunities-from-food-waste-world-wildlife/876213/",
+              "summary": "The more than 530,000 tons of annual food waste in K-12 are ripe for hands-on STEM lessons in everything from composting projects to district-run farms.",
+              "image": "https://imgproxy.divecdn.com/iaWRQHxOdk9H6ix7UrkUEye6WxpVLadIrrcZpcvV86Y/g:nowe:0:0/c:4032:2277/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQzOTU1NjM0LmpwZw==.webp",
+              "date": "Thu, 03 Dec 2026 05:00:00 -0500"
+            },
             {
               "title": "Shrinking of Education Department research arm puts mission at risk, GAO says",
               "link": "https://www.k12dive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk/876179/",
@@ -1548,27 +1569,6 @@
               "summary": "Justices weighed the constitutionality of state and local bans, examining the damage such weapons can cause and law enforcement response to them.",
               "image": "https://imgproxy.divecdn.com/LbIZ2ZNrgOR5uJhWEzm3WK5yw5vrI2-TPaaxBf9joq8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjc4NjE4ODI0X3JOMFBMUEUuanBn.webp",
               "date": "Wed, 02 Dec 2026 16:04:24 -0500"
-            },
-            {
-              "title": "How to approach media literacy in the AI age",
-              "link": "https://www.k12dive.com/news/how-should-media-literacy-be-approached-in-the-ai-age/876156/",
-              "summary": "Along with being able to discern the credibility of information, students must also know how to decipher whether a source is even real, experts say.",
-              "image": "https://imgproxy.divecdn.com/1JOrqUyIYRCLvdUWSb-hzikpjaKpbwPMqJ0KoPaRl2Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MDAyMzQ0MjZfRHNXcjZRUi5qcGc=.webp",
-              "date": "Wed, 02 Dec 2026 14:00:00 -0500"
-            },
-            {
-              "title": "When preschoolers get fidgety, sensory input is key",
-              "link": "https://www.k12dive.com/news/when-preschoolers-get-fidgety-sensory-input-is-key/876159/",
-              "summary": "Educators must accept that some young learners won\u2019t sit perfectly still and figure out how to keep them stimulated, a Stanford professor says.",
-              "image": "https://imgproxy.divecdn.com/LSM0rT3fA_d3t-vE8YlQCNCMRA2tbxpkx932MeTXhGo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk5Mzc5NDgwLmpwZw==.webp",
-              "date": "Wed, 02 Dec 2026 12:45:37 -0500"
-            },
-            {
-              "title": "What prompts typically underserved students to overachieve?",
-              "link": "https://www.k12dive.com/news/what-prompts-typically-underserved-students-to-overachieve/876056/",
-              "summary": "A Texas district \u201crowed together\u201d on instruction, professional learning and coaching initiatives, an NWEA case study found.",
-              "image": "https://imgproxy.divecdn.com/4IEOYP1eo40l1uidQzcYiCmC9oazMY0tRpqHeJzdR1o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzM5MDQwNTg3XzEuanBn.webp",
-              "date": "Wed, 02 Dec 2026 05:00:00 -0500"
             }
           ]
         },
@@ -1624,47 +1624,47 @@
           "name": "Social Media Today",
           "url": "https://www.socialmediatoday.com",
           "lead_story": {
-            "title": "Meta announces AI upgrades to Facebook Dating",
-            "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
-            "summary": "New AI matching, along with Instagram profile integration, will provide more context for the system to find potential partners.",
-            "image": null,
-            "date": "Wed, 02 Dec 2026 18:52:20 -0500"
+            "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
+            "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
+            "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+            "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
+            "date": "Thu, 03 Dec 2026 17:27:39 -0500"
           },
           "top_stories": [
             {
-              "title": "Instagram implements algorithm opt-out for US teens",
-              "link": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/",
-              "summary": "The change is the first part of Meta's settlement agreement over social media harms.",
-              "image": "https://imgproxy.divecdn.com/aCerhjVtf0rL9-EBBXJk232O9LhqNmhWaBGoQ_dv1Ms/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzMzNzM1OTk3LmpwZw==.webp",
-              "date": "Wed, 02 Dec 2026 18:33:37 -0500"
+              "title": "Snap confirms initial shipments of Specs glasses",
+              "link": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378/",
+              "summary": "The company\u2019s AR devices are starting to ship out to customers this week, although initial reviews have been mixed.",
+              "image": null,
+              "date": "Thu, 03 Dec 2026 17:22:57 -0500"
             },
             {
-              "title": "Snapchat expands AI-powered bot assistance to all advertisers",
-              "link": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
-              "summary": "The tool, located in Snapchat Ads Manager, is designed to offer guidance on campaign set-up and streamline ad creation.",
+              "title": "More than 40% of LinkedIn posts flagged as AI-generated",
+              "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
+              "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
               "image": null,
-              "date": "Wed, 02 Dec 2026 18:06:06 -0500"
+              "date": "Thu, 03 Dec 2026 16:42:43 -0500"
             },
             {
-              "title": "Facebook expands AI disclosures",
-              "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
-              "summary": "The platform is updating its rules to limit the reach of unlabeled artificial intelligence-generated content.",
+              "title": "Muse Charm launches in the US",
+              "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
+              "summary": "Meta\u2019s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
               "image": null,
-              "date": "Wed, 02 Dec 2026 17:58:11 -0500"
+              "date": "Thu, 03 Dec 2026 16:20:08 -0500"
             },
             {
-              "title": "Instagram expands enforcement of AI content labels",
-              "link": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
-              "summary": "The platform is putting more onus on creators to label their AI-generated images and videos in the app.",
+              "title": "LinkedIn report sourced from AI-generated personas",
+              "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
+              "summary": "The platform\u2019s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
               "image": null,
-              "date": "Wed, 02 Dec 2026 14:20:25 -0500"
+              "date": "Thu, 03 Dec 2026 14:18:57 -0500"
             },
             {
-              "title": "Meta announces 12th new app of 2026",
-              "link": "https://www.socialmediatoday.com/news/meta-announces-12th-new-app-of-2026/876094/",
-              "summary": "The latest addition will offer listings of local events, sourced from places including Instagram and Facebook.",
+              "title": "Meta announces AI upgrades to Facebook Dating",
+              "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
+              "summary": "New AI matching, along with Instagram profile integrations, will provide more context for the system to find potential partners.",
               "image": null,
-              "date": "Tue, 01 Dec 2026 18:38:06 -0500"
+              "date": "Wed, 02 Dec 2026 18:52:20 -0500"
             }
           ]
         },
@@ -1672,7 +1672,7 @@
           "name": "Customer Experience Dive",
           "url": "https://www.customerexperiencedive.com",
           "lead_story": {
-            "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+            "title": "Qualtrics appoints former Microsoft, Amazon executive chief customer officer",
             "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
             "summary": "Gabriele Masili will lead the company\u2019s post-sales organization, supporting a shift at Qualtrics to use AI to anticipate customer needs and act on them right away.",
             "image": "https://imgproxy.divecdn.com/XX3bvNH07z-qJ4Jnd4mmc-T38sXpIMMsBVt3ZzrUhx4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9YNF9zaWduLkpQRw==.webp",
