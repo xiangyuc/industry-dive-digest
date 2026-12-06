@@ -1,6 +1,6 @@
 {
-  "date": "December 05, 2026",
-  "updated_at": "2026-12-05 03:15:30 UTC",
+  "date": "December 06, 2026",
+  "updated_at": "2026-12-06 02:54:50 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -68,7 +68,7 @@
             {
               "title": "CFOs On the Move: Week ending Dec. 4",
               "link": "https://www.cfo.com/news/cfos-on-the-move-dec-4-Brad-Floering-Snowflake-Luisa-Gomez-Bravo-NatWest-Liz-Coddington-Fanatics/876306/",
-              "summary": "Snowflake promotes its SVP of finance to finance chief, NatWest appoints a BBVA alum as CFO and Fanatics Betting & Gaming hires Peloton\u2019s former CFO.",
+              "summary": "Snowflake promotes its SVP of finance to finance chief, NatWest appoints a BBVA alum as CFO and Fanatics Betting & Gaming hires Peloton\u2019s former chief financial officer.",
               "image": "https://imgproxy.divecdn.com/NPPm-CJpKK7LaizeUPi6RBxarESKESffYewt9LXR3hI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDY1MDUwMzUyLmpwZw==.webp",
               "date": "Fri, 04 Dec 2026 09:04:06 -0500"
             },
@@ -162,6 +162,13 @@
           },
           "top_stories": [
             {
+              "title": "BNPL use surges for holiday retail",
+              "link": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
+              "summary": "Buy now, pay later spending increased as cash-strapped consumers turned to the financing tool over the Black Friday-Cyber Monday weekend.",
+              "image": "https://imgproxy.divecdn.com/DA6hPrRCuuO9iO0S_QZxzJwUS56aI2jM5VXS-_Jpdqo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTUzOTkyLmpwZw==.webp",
+              "date": "Fri, 04 Dec 2026 07:27:09 -0500"
+            },
+            {
               "title": "FedNow adds cross-border option",
               "link": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
               "summary": "The Federal Reserve finalized a new rule Tuesday letting intermediaries use the instant payments system to help move money over borders.",
@@ -188,13 +195,6 @@
               "summary": "Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions.",
               "image": "https://imgproxy.divecdn.com/DCow0eW42v3OIo8MJPwNQLgwJmXD6l3iWOz9ztCWsUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4MDc3MzQ2X3B0Q2Z4aVcuanBn.webp",
               "date": "Wed, 02 Dec 2026 10:25:00 -0500"
-            },
-            {
-              "title": "Agentic fraud creeps into holidays",
-              "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
-              "summary": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking.",
-              "image": "https://imgproxy.divecdn.com/UDnTBozrglIMubBnWICp1Z1RG0-1p0v9Evq4mXkJBlw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUxNTQyMTkwLmpwZw==.webp",
-              "date": "Tue, 01 Dec 2026 10:50:00 -0500"
             }
           ]
         },
@@ -795,7 +795,7 @@
           "lead_story": {
             "title": "The fast food value war is over. The quality war is just beginning.",
             "link": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
-            "summary": "Traffic gains from value competition have been small and ephemeral in recent years, and sector leaders are abandoning price-point value in favor of better food, BTIG found.",
+            "summary": "Recent value plays drove small and ephemeral traffic gains for restaurants. Now brands are emphasizing food quality over menu prices, BTIG found.",
             "image": null,
             "date": "Fri, 04 Dec 2026 09:09:08 -0500"
           },
@@ -803,7 +803,7 @@
             {
               "title": "AI or not, dynamic restaurant pricing is nothing new",
               "link": "https://www.restaurantdive.com/news/ai-or-not-dynamic-restaurant-pricing-is-nothing-new/876354/",
-              "summary": "Adjusting prices by consumer, time of day and other elements is nothing new and would offer diners spending choices, Milos Bujisic of New York University writes.",
+              "summary": "Happy hours, lunch specials and early-bird menus are examples of restaurants changing prices during certain times of day, writes Milos Bujisic of New York University.",
               "image": "https://imgproxy.divecdn.com/G6ZpGdc3jjeFW17mARUbMoSAlWXVLlv6FW4bMF5Cnac/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg0NTI1MDcyLmpwZw==.webp",
               "date": "Fri, 04 Dec 2026 09:02:00 -0500"
             },
@@ -1139,9 +1139,9 @@
           "name": "Facilities Dive",
           "url": "https://www.facilitiesdive.com",
           "lead_story": {
-            "title": "First phase complete for JFK Terminal 6",
+            "title": "First phase complete for JFK Airport Terminal 6",
             "link": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/",
-            "summary": "A centerpiece of the airport\u2019s $19 billion redevelopment project, the terminal hosts modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New Jer...",
+            "summary": "A centerpiece of the airport\u2019s $19 billion redevelopment project, the terminal features modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New ...",
             "image": "https://imgproxy.divecdn.com/d3jUTiW2ap6yWj6vVWFt0ASHkN7RZHriKp2r9TRRnAo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9KRkstTWlsbGVubml1bS1QYXJ0bmVycy1JbWFnZS5qcGc=.webp",
             "date": "Fri, 04 Dec 2026 12:42:36 -0500"
           },
@@ -1536,7 +1536,7 @@
           },
           "top_stories": [
             {
-              "title": "Education Department rescinded 118 guidance documents for districts",
+              "title": "Education Department rescinds 118 guidance documents",
               "link": "https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/",
               "summary": "The agency said the move, which annuls several inclusivity initiatives, will curb federal overreach. One expert said it will cause confusion for schools.",
               "image": "https://imgproxy.divecdn.com/hM9KSoAwTuiZilF3SVWIsz_pQ4bNEO9NtE8vvdqkIiA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAyODA2NDU0LmpwZw==.webp",
@@ -1626,7 +1626,7 @@
           "lead_story": {
             "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
             "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
-            "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+            "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
             "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
             "date": "Thu, 03 Dec 2026 17:27:39 -0500"
           },
@@ -1641,19 +1641,19 @@
             {
               "title": "More than 40% of LinkedIn posts flagged as AI-generated",
               "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
-              "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+              "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
               "image": null,
               "date": "Thu, 03 Dec 2026 16:42:43 -0500"
             },
             {
               "title": "Muse Charm launches in the US",
               "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
-              "summary": "Meta\u2019s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+              "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
               "image": null,
               "date": "Thu, 03 Dec 2026 16:20:08 -0500"
             },
             {
-              "title": "LinkedIn report sourced from AI-generated personas",
+              "title": "LinkedIn publishes report sourced from AI-generated personas",
               "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
               "summary": "The platform\u2019s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
               "image": null,
