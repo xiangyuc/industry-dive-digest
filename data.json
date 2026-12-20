@@ -1,6 +1,6 @@
 {
-  "date": "December 19, 2026",
-  "updated_at": "2026-12-19 00:58:47 UTC",
+  "date": "December 20, 2026",
+  "updated_at": "2026-12-20 00:20:44 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -25,13 +25,6 @@
               "date": "Fri, 18 Dec 2026 08:38:33 -0500"
             },
             {
-              "title": "AI-enabled attacks top of mind for the Fed: Bowman",
-              "link": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
-              "summary": "Regulators are working together and with the intelligence community, and are sharing information with banks as it\u2019s received to bolster banks\u2019 own cyber resilience plans, she said.",
-              "image": "https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp",
-              "date": "Thu, 17 Dec 2026 12:23:51 -0500"
-            },
-            {
               "title": "DOJ blasts JPMorgan, other banks in debanking report",
               "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
               "summary": "JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.\u2019s U.S. attorney said the bank didn\u2019t break any laws.",
@@ -51,6 +44,13 @@
               "summary": "Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.",
               "image": "https://imgproxy.divecdn.com/iftmxk0ZFcJg9wWHTMAmfQRfBJBT7NSpUdTqpGdVWhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjU2MjkzNTYwLmpwZw==.webp",
               "date": "Wed, 16 Dec 2026 12:24:55 -0500"
+            },
+            {
+              "title": "HUD investigating SouthState over mortgage lending",
+              "link": "https://www.bankingdive.com/news/hud-investigating-southstate-over-mortgage-lending/886059/",
+              "summary": "SouthState Bank\u2019s five-year, $8.3 billion plan to serve certain communities may run afoul of the Fair Housing Act, the Department of Housing and Urban Development said.",
+              "image": "https://imgproxy.divecdn.com/pp9O0FF9loAfxar685_JHdHZjsNfmKk7aKzqSBr6apw/g:nowe:0:104/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjIzNTM4MTg0X21QYUc2R1QuanBn.webp",
+              "date": "Wed, 16 Dec 2026 12:21:04 -0500"
             }
           ]
         },
@@ -359,7 +359,7 @@
           },
           "top_stories": [
             {
-              "title": "Singulr drafts veteran channel leader to drive partner-first strategy",
+              "title": "Singulr AI drafts veteran channel leader to drive partner-first strategy",
               "link": "https://www.channeldive.com/news/singulr-drafts-veteran-channel-leader-to-drive-partner-first-strategy/886238/",
               "summary": "Head of Channels and Alliances Dave Yow brings more than 20 years of experience with Cisco, VMware and Nutanix to his new role.",
               "image": "https://imgproxy.divecdn.com/dj2UuSEKDvBHn-uOY_2tIuXwWDAcLZpyLIOAWYT0Wm8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg1NTIzNDY2LmpwZw==.webp",
@@ -1149,14 +1149,14 @@
             {
               "title": "Air Force to pilot KODE OS building data platform",
               "link": "https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320/",
-              "summary": "The U.S. General Services Administration is expanding its use of the platform to more of its buildings as well.",
+              "summary": "In addition, the U.S. General Services Administration is expanding its use of the platform to more of its buildings.",
               "image": "https://imgproxy.divecdn.com/-w4H3KQNJufOSPZWDkYRyVv0PVckg2cX042JOhVmsTk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY1NDA1MzE3LmpwZw==.webp",
               "date": "Fri, 18 Dec 2026 11:54:08 -0500"
             },
             {
               "title": "Walmart completes over 25 rapid store remodels",
               "link": "https://www.facilitiesdive.com/news/walmart-completes-over-25-rapid-store-remodels/886219/",
-              "summary": "The quick-turn remodel generally involves closing the store to update signage and LED lighting and expand aisles while leaving pharmacies and fuel stations open, the company says.",
+              "summary": "The quick-turn remodel generally involves closing the store while leaving pharmacies and fuel stations open to update signage and LED lighting and expand aisles, the company says.",
               "image": "https://imgproxy.divecdn.com/qwItD34Qt87eIJCdtIxOlZWNNIhAx0qKksGJO5r4RJs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X3N0b3JlX2Zyb250X2R1cmluZ19hX3N0b3JlX3JlbW9kZWwuanBn.webp",
               "date": "Fri, 18 Dec 2026 11:37:00 -0500"
             },
@@ -1283,9 +1283,9 @@
           "name": "Smart Cities Dive",
           "url": "https://www.smartcitiesdive.com",
           "lead_story": {
-            "title": "Few transit projects opened in 2026, and the federal funding picture remains bleak, researcher says",
+            "title": "Only 8 transit projects opened in 2026",
             "link": "https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/",
-            "summary": "A \u201crelatively low number of transit projects opening in the U.S.\u201d may be the new norm, Urban Institute\u2019s Yonah Freemark said.",
+            "summary": "With a bleak outlook for federal transit funding, fewer openings may be the new norm, Urban Institute\u2019s Yonah Freemark said.",
             "image": "https://imgproxy.divecdn.com/MQwuDN6sZkFcxbVDacWvinXIYSXG1yqcC-qAecD1XI0/g:nowe:0:459/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI1MTIzMV9Dcm9zc2xha2VfUFJPLVBCLTAwMDEuanBn.webp",
             "date": "Fri, 18 Dec 2026 11:28:00 -0500"
           },
@@ -1530,7 +1530,7 @@
           "lead_story": {
             "title": "Over 100 incidents of ICE enforcement documented near schools",
             "link": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/",
-            "summary": "The Department of Homeland Security maintains that it \u201cdoes not target schools.\u201d A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+            "summary": "The U.S. Department of Homeland Security says it \u201cdoes not target schools.\u201d A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
             "image": "https://imgproxy.divecdn.com/a0bNIbJrZQXaDncFiOEOcynig9cH8TpDRGxwahi4k3k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYwMjg0NTAwLmpwZw==.webp",
             "date": "Fri, 18 Dec 2026 16:39:40 -0500"
           },
@@ -1626,7 +1626,7 @@
           "lead_story": {
             "title": "Snapchat wants to scan devices for user information",
             "link": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/",
-            "summary": "The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
+            "summary": "The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
             "image": null,
             "date": "Thu, 17 Dec 2026 18:22:04 -0500"
           },
@@ -1634,12 +1634,12 @@
             {
               "title": "X Money is now available to all US users",
               "link": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/",
-              "summary": "The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
+              "summary": "The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
               "image": null,
               "date": "Thu, 17 Dec 2026 18:18:36 -0500"
             },
             {
-              "title": "LinkedIn is letting members list their influences",
+              "title": "LinkedIn lets users list their influences",
               "link": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/",
               "summary": "The platform is encouraging users to highlight the people, books and podcasts that have shaped their professional lives.",
               "image": "https://imgproxy.divecdn.com/sYCI9oSlSMbu7n_61229DhvvgOR1cf5KLOaAF6zrwpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9pbmZsdWVuY2VzLnBuZw==.webp",
@@ -1648,14 +1648,14 @@
             {
               "title": "EU Commission levies $2B fine against TikTok",
               "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
-              "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address \u201cserious risks to the well-being\u201d of TikTok users.",
+              "summary": "The penalty addresses what the Commission calls a breach of the Digital Services Act and a failure to address \u201cserious risks to the well-being\u201d of TikTok users.",
               "image": "https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp",
               "date": "Thu, 17 Dec 2026 18:13:24 -0500"
             },
             {
               "title": "TikTok adds holiday personalization features",
               "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-              "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
+              "summary": "Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.",
               "image": null,
               "date": "Thu, 17 Dec 2026 18:05:27 -0500"
             },
