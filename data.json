@@ -1,6 +1,6 @@
 {
-  "date": "December 20, 2026",
-  "updated_at": "2026-12-20 00:20:44 UTC",
+  "date": "December 21, 2026",
+  "updated_at": "2026-12-21 00:52:00 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -25,6 +25,13 @@
               "date": "Fri, 18 Dec 2026 08:38:33 -0500"
             },
             {
+              "title": "AI-enabled attacks top of mind for the Fed: Bowman",
+              "link": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+              "summary": "Regulators are working together and with the intelligence community, and are sharing information with banks as it\u2019s received to bolster banks\u2019 own cyber resilience plans, she said.",
+              "image": "https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp",
+              "date": "Thu, 17 Dec 2026 12:23:51 -0500"
+            },
+            {
               "title": "DOJ blasts JPMorgan, other banks in debanking report",
               "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
               "summary": "JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.\u2019s U.S. attorney said the bank didn\u2019t break any laws.",
@@ -44,13 +51,6 @@
               "summary": "Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.",
               "image": "https://imgproxy.divecdn.com/iftmxk0ZFcJg9wWHTMAmfQRfBJBT7NSpUdTqpGdVWhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjU2MjkzNTYwLmpwZw==.webp",
               "date": "Wed, 16 Dec 2026 12:24:55 -0500"
-            },
-            {
-              "title": "HUD investigating SouthState over mortgage lending",
-              "link": "https://www.bankingdive.com/news/hud-investigating-southstate-over-mortgage-lending/886059/",
-              "summary": "SouthState Bank\u2019s five-year, $8.3 billion plan to serve certain communities may run afoul of the Fair Housing Act, the Department of Housing and Urban Development said.",
-              "image": "https://imgproxy.divecdn.com/pp9O0FF9loAfxar685_JHdHZjsNfmKk7aKzqSBr6apw/g:nowe:0:104/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjIzNTM4MTg0X21QYUc2R1QuanBn.webp",
-              "date": "Wed, 16 Dec 2026 12:21:04 -0500"
             }
           ]
         },
@@ -121,6 +121,13 @@
               "date": "Fri, 18 Dec 2026 15:52:54 -0500"
             },
             {
+              "title": "Nvidia faces risk of adverse opinion from PwC",
+              "link": "https://www.cfodive.com/news/nvidia-faces-risk-adverse-opinion-from-pwc/886355/",
+              "summary": "Speculation is growing as to whether Nvidia\u2019s fiscal 2027 10-K will include a clean audit opinion from PricewaterhouseCoopers.",
+              "image": "https://imgproxy.divecdn.com/7M8yxtnBC5kxAonqDI-aibh64a1MMKLfopXdkWZf4S8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA3NjgwNDU4LmpwZw==.webp",
+              "date": "Fri, 18 Dec 2026 15:39:23 -0500"
+            },
+            {
               "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China",
               "link": "https://www.cfodive.com/news/lutnick-shifts-blame-failure-limit-nvidia-ai-chip-exports-china-trump/886250/",
               "summary": "The failure to prevent China from obtaining Nvidia chips \u201chas put our national defense in a quagmire pit,\u201d Senate Banking Committee Chair Tim Scott told Commerce Secretary Howard Lutnick.",
@@ -140,13 +147,6 @@
               "summary": "Investment in the technology is thriving even as overall transaction volume remains more subdued, PwC analysts said.",
               "image": "https://imgproxy.divecdn.com/WOoc36h76un854WAFO4gPFvVIhlVW7UvuJHp13dL6TQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NQV9IZWFkZXIuanBn.webp",
               "date": "Thu, 17 Dec 2026 16:02:49 -0500"
-            },
-            {
-              "title": "Catena names first CFO after raising $30M",
-              "link": "https://www.cfodive.com/news/catena-names-first-cfo-after-raising-30m/886225/",
-              "summary": "Catena named crypto industry alum Betsabe Botaitis as its first CFO as it pursues a banking charter to create a regulated, \u201cAI native\u201d financial institution.",
-              "image": "https://imgproxy.divecdn.com/EYS_QZHmCXa2sHqxAWduId_mlVI2HNvaarBAdk6ocME/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdGFibGVjb2luLmpwZw==.webp",
-              "date": "Thu, 17 Dec 2026 14:48:55 -0500"
             }
           ]
         },
@@ -502,7 +502,7 @@
           "lead_story": {
             "title": "Quest scales up consumer push with lab tests on Apple Health",
             "link": "https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/",
-            "summary": "Growth in Quest Diagnostics\u2019 consumer health business is expected to top 30% this year as more people buy lab tests directly without waiting for a doctor\u2019s referral.",
+            "summary": "Growth in Quest Diagnostics\u2019 consumer health business is expected to top 30% this year as more people buy lab tests without waiting for a doctor\u2019s referral.",
             "image": "https://imgproxy.divecdn.com/8lUQOv5Vy_bTVq6WhYryLl-T1NFIFel4BAoXky6BWGc/g:nowe:0:183/c:1800:1016/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjExODQzNjU5LmpwZw==.webp",
             "date": "Fri, 18 Dec 2026 14:55:25 -0500"
           },
@@ -747,7 +747,7 @@
           "lead_story": {
             "title": "ExtraMile turns to AI to drive more store traffic",
             "link": "https://www.cstoredive.com/news/extramile-turns-to-ai-to-drive-more-store-traffic/886200/",
-            "summary": "The retailer has tapped location marketing platform Uberall to help its locations appear more often in AI-generated recommendations.",
+            "summary": "The retailer has tapped location marketing platform Uberall to help its sites appear more often in AI-generated recommendations.",
             "image": "https://imgproxy.divecdn.com/EfoZqF8G4aJ4vHgGus8s3QsvSus842BsAHs0osN7mdE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9leHRyYW1pbGUuanBn.webp",
             "date": "Fri, 18 Dec 2026 08:47:12 -0500"
           },
@@ -755,7 +755,7 @@
             {
               "title": "3 Big Numbers: Couche-Tard\u2019s year of growth",
               "link": "https://www.cstoredive.com/news/3-big-numbers-couche-tards-year-of-growth/886207/",
-              "summary": "The retailer took some big swings on the M&A front while continuing to expand through store development and new builds.",
+              "summary": "The Canadian company took some big swings on the M&A front while continuing to expand through store development and new builds.",
               "image": "https://imgproxy.divecdn.com/45Jlmbo3jyHzCkjMX2Az69yxnauZ9TkRkDEQ_xaGI8k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaXJjbGVLX0xvdWlzdmlsbGVfS1lfNDcwMzM3Nl9PdXRkb29yX1VQREFURS0wMS03Njh4NTEyLmpwZw==.webp",
               "date": "Fri, 18 Dec 2026 08:46:18 -0500"
             },
@@ -1048,14 +1048,14 @@
             {
               "title": "Hyundai Motor North America CEO appointed head of global sales",
               "link": "https://www.wardsauto.com/news/hyundai-motor-north-america-ceo-appointed-head-of-global-sales/886247/",
-              "summary": "Under current president and CEO Randy Parker, the automaker achieved multiple quarters of record breaking sales in the U.S. over the past two years.",
+              "summary": "Under current president and CEO Randy Parker, the automaker achieved multiple quarters of record-breaking sales in the U.S. over the past two years.",
               "image": "https://imgproxy.divecdn.com/Vo3lAkewUpuGPzN82FQuTIYUeN6PeIayJ7ViPqohiZ0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTItMTdfYXRfMy4xNi4zOVBNLnBuZw==.webp",
               "date": "Fri, 18 Dec 2026 11:02:00 -0500"
             },
             {
               "title": "Audi confirms US-built off-road SUV",
               "link": "https://www.wardsauto.com/news/audi-confirms-us-built-off-road-suv/886224/",
-              "summary": "New model will use Scout Motors\u2019 body-on-frame platform and be manufactured in South Carolina beginning around 2030.",
+              "summary": "The new model will use Scout Motors\u2019 body-on-frame platform and be manufactured in South Carolina beginning around 2030.",
               "image": "https://imgproxy.divecdn.com/82PHHF6aKxBrLwlHczhzOwmlaE6FI0sCrp4Xv8pxmB8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY291dF9UcmF2ZWxlcl9Nb3VudGFpbnNpZGVfRVhULTIuanBn.webp",
               "date": "Fri, 18 Dec 2026 10:40:00 -0500"
             },
@@ -1149,14 +1149,14 @@
             {
               "title": "Air Force to pilot KODE OS building data platform",
               "link": "https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320/",
-              "summary": "In addition, the U.S. General Services Administration is expanding its use of the platform to more of its buildings.",
+              "summary": "The U.S. General Services Administration is expanding its use of the platform to more of its buildings as well.",
               "image": "https://imgproxy.divecdn.com/-w4H3KQNJufOSPZWDkYRyVv0PVckg2cX042JOhVmsTk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY1NDA1MzE3LmpwZw==.webp",
               "date": "Fri, 18 Dec 2026 11:54:08 -0500"
             },
             {
               "title": "Walmart completes over 25 rapid store remodels",
               "link": "https://www.facilitiesdive.com/news/walmart-completes-over-25-rapid-store-remodels/886219/",
-              "summary": "The quick-turn remodel generally involves closing the store while leaving pharmacies and fuel stations open to update signage and LED lighting and expand aisles, the company says.",
+              "summary": "The quick-turn remodel generally involves closing the store to update signage and LED lighting and expand aisles while leaving pharmacies and fuel stations open, the company says.",
               "image": "https://imgproxy.divecdn.com/qwItD34Qt87eIJCdtIxOlZWNNIhAx0qKksGJO5r4RJs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X3N0b3JlX2Zyb250X2R1cmluZ19hX3N0b3JlX3JlbW9kZWwuanBn.webp",
               "date": "Fri, 18 Dec 2026 11:37:00 -0500"
             },
@@ -1197,7 +1197,7 @@
             {
               "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
               "link": "https://www.hoteldive.com/news/aimbridge-promotes-mike-miller-to-cfo/886277/",
-              "summary": "Plus, Concord Hospitality appointed a new regional vice president of operations, and Homes & Villas by Marriott Bonvoy integrated flexible payment options.",
+              "summary": "Plus, Concord Hospitality appointed a new regional VP of operations, and Homes & Villas by Marriott Bonvoy integrated flexible payment options.",
               "image": "https://imgproxy.divecdn.com/AsLFReDODuZ-dMmLjPdUwDeOezGLNHBJLMrRcc4U_AM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NaWtlX01pbGxlcl8yMDI0X3dlYnNpdGVfM2FXSmFrUC5qcGc=.webp",
               "date": "Fri, 18 Dec 2026 00:14:12 -0500"
             },
@@ -1283,27 +1283,13 @@
           "name": "Smart Cities Dive",
           "url": "https://www.smartcitiesdive.com",
           "lead_story": {
-            "title": "Only 8 transit projects opened in 2026",
+            "title": "Few transit projects opened in 2026, and the federal funding picture remains bleak, researcher says",
             "link": "https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/",
-            "summary": "With a bleak outlook for federal transit funding, fewer openings may be the new norm, Urban Institute\u2019s Yonah Freemark said.",
+            "summary": "A \u201crelatively low number of transit projects opening in the U.S.\u201d may be the new norm, Urban Institute\u2019s Yonah Freemark said.",
             "image": "https://imgproxy.divecdn.com/MQwuDN6sZkFcxbVDacWvinXIYSXG1yqcC-qAecD1XI0/g:nowe:0:459/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI1MTIzMV9Dcm9zc2xha2VfUFJPLVBCLTAwMDEuanBn.webp",
             "date": "Fri, 18 Dec 2026 11:28:00 -0500"
           },
           "top_stories": [
-            {
-              "title": "How 2 cities are bolstering eviction prevention",
-              "link": "https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/",
-              "summary": "Philadelphia and Boston are working with tenants and landlords to resolve issues ahead of court filings.",
-              "image": "https://imgproxy.divecdn.com/FxWKgQPkRBFBnnCOBRzy5xbJFmXe9zrRb-rym5lW-cE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDY4ODQ5MzI4LmpwZw==.webp",
-              "date": "Fri, 18 Dec 2026 11:08:01 -0500"
-            },
-            {
-              "title": "Houston\u2019s new ICE policy triggers federal lawsuit",
-              "link": "https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
-              "summary": "A U.S. attorney called Houston\u2019s policy the start of \u201ca new campaign of local-government rebellion against federal law enforcement,\u201d and the Justice Department vowed to bring more lawsuits.",
-              "image": "https://imgproxy.divecdn.com/yuZ-4Sw9sTRZ523kawFBQks9IEKqoXRCCQGaMwyxXF0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTE3NzI1MjI4LmpwZw==.webp",
-              "date": "Fri, 18 Dec 2026 10:48:26 -0500"
-            },
             {
               "title": "Intercity bus ridership grows with low fares, newer buses, station upgrades",
               "link": "https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/",
@@ -1324,6 +1310,20 @@
               "summary": "The 5.2-mile extension, funded by state and local authorities, connects two St. Louis-area airports and is expected to drive economic development in the area.",
               "image": "https://imgproxy.divecdn.com/_35PxKtUFsRVDeQeJ-Ud68XZyFL3zStvVTiA45-ZJ4E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTItMTZfYXRfMTAuMTMuMjhBTS5wbmc=.webp",
               "date": "Wed, 16 Dec 2026 11:45:00 -0500"
+            },
+            {
+              "title": "LA\u2019s new mayor begins homelessness reforms by cutting ties with overseeing agency",
+              "link": "https://www.smartcitiesdive.com/news/la-mayor-homelessness-reforms-lahsa-raman/886036/",
+              "summary": "The city will launch a new department responsible for managing programs for people experiencing homelessness, Mayor Nithya Raman said.",
+              "image": "https://imgproxy.divecdn.com/WGNSDSmHeFc--rRPOMpVHMit_03SPEQBkxUI-GhxswA/g:nowe:0:0/c:832:470/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAzNzQ4OTE4LmpwZw==.webp",
+              "date": "Wed, 16 Dec 2026 11:06:18 -0500"
+            },
+            {
+              "title": "Robotaxi charging depots proliferate across the US",
+              "link": "https://www.smartcitiesdive.com/news/voltera-electric-robotaxi-charging-hubs-6-cities/877264/",
+              "summary": "Fleet-charging company Voltera added 400 new charging stalls in seven cities this year, with more coming in the next two years.",
+              "image": null,
+              "date": "Tue, 15 Dec 2026 10:34:00 -0500"
             }
           ]
         }
@@ -1338,15 +1338,15 @@
           "lead_story": {
             "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
             "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-            "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration\u2019s deals with energy companies to cancel such projects.",
+            "summary": "The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration\u2019s deals with energy companies to cancel such projects.",
             "image": "https://imgproxy.divecdn.com/PLxbW3NNkWZL3qMSDGBy8rvfKvbyrR5xUYhDWMwgNFE/g:nowe:0:15/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTYyNjQ2OTA1LmpwZw==.webp",
             "date": "Fri, 18 Dec 2026 11:12:41 -0500"
           },
           "top_stories": [
             {
-              "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+              "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
               "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-              "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according t...",
+              "summary": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it has a build cost of more than $7,000/kW, according to a Jefferies ...",
               "image": "https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp",
               "date": "Fri, 18 Dec 2026 10:13:01 -0500"
             },
@@ -1392,13 +1392,6 @@
           },
           "top_stories": [
             {
-              "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-              "link": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
-              "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration\u2019s deals with energy companies to cancel such projects.",
-              "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
-              "date": "Fri, 18 Dec 2026 11:12:41 -0500"
-            },
-            {
               "title": "What companies should say \u2014 and do \u2014 about climate and DEI in 2027",
               "link": "https://www.esgdive.com/news/what-companies-should-say-and-do-about-climate-dei-in-2027-sia-addison/886286/",
               "summary": "As the U.S. political environment shifts again, companies should think about communicating ESG progress in a divided government, according to a sustainability communications executive.",
@@ -1425,6 +1418,13 @@
               "summary": "Europe leads in sustainability reporting compared to other regions, but disclosures are nearly ubiquitous among the top 100 U.S. companies, according to a report from the accounting firm.",
               "image": "https://imgproxy.divecdn.com/BVAU0gR3fmh_yJPFpDSrbeFLezg6baEFvVlOoHGuTmE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE5MTc0OTM0LmpwZw==.webp",
               "date": "Wed, 16 Dec 2026 12:48:00 -0500"
+            },
+            {
+              "title": "Most people say they want to work at companies that prioritize DEI",
+              "link": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/",
+              "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
+              "image": "https://imgproxy.divecdn.com/mQHrKOpNearm_MoROMmpvlF5AMl819W6BvcPvlGGJUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDc0MTU5MjYxLmpwZw==.webp",
+              "date": "Wed, 16 Dec 2026 11:27:00 -0500"
             }
           ]
         },
@@ -1530,7 +1530,7 @@
           "lead_story": {
             "title": "Over 100 incidents of ICE enforcement documented near schools",
             "link": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/",
-            "summary": "The U.S. Department of Homeland Security says it \u201cdoes not target schools.\u201d A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+            "summary": "The Department of Homeland Security maintains that it \u201cdoes not target schools.\u201d A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
             "image": "https://imgproxy.divecdn.com/a0bNIbJrZQXaDncFiOEOcynig9cH8TpDRGxwahi4k3k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYwMjg0NTAwLmpwZw==.webp",
             "date": "Fri, 18 Dec 2026 16:39:40 -0500"
           },
@@ -1626,7 +1626,7 @@
           "lead_story": {
             "title": "Snapchat wants to scan devices for user information",
             "link": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/",
-            "summary": "The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
+            "summary": "The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
             "image": null,
             "date": "Thu, 17 Dec 2026 18:22:04 -0500"
           },
@@ -1634,12 +1634,12 @@
             {
               "title": "X Money is now available to all US users",
               "link": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/",
-              "summary": "The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
+              "summary": "The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
               "image": null,
               "date": "Thu, 17 Dec 2026 18:18:36 -0500"
             },
             {
-              "title": "LinkedIn lets users list their influences",
+              "title": "LinkedIn is letting members list their influences",
               "link": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/",
               "summary": "The platform is encouraging users to highlight the people, books and podcasts that have shaped their professional lives.",
               "image": "https://imgproxy.divecdn.com/sYCI9oSlSMbu7n_61229DhvvgOR1cf5KLOaAF6zrwpE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9pbmZsdWVuY2VzLnBuZw==.webp",
@@ -1648,14 +1648,14 @@
             {
               "title": "EU Commission levies $2B fine against TikTok",
               "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
-              "summary": "The penalty addresses what the Commission calls a breach of the Digital Services Act and a failure to address \u201cserious risks to the well-being\u201d of TikTok users.",
+              "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address \u201cserious risks to the well-being\u201d of TikTok users.",
               "image": "https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp",
               "date": "Thu, 17 Dec 2026 18:13:24 -0500"
             },
             {
               "title": "TikTok adds holiday personalization features",
               "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-              "summary": "Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.",
+              "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
               "image": null,
               "date": "Thu, 17 Dec 2026 18:05:27 -0500"
             },
