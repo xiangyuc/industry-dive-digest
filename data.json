@@ -1,6 +1,6 @@
 {
-  "date": "December 24, 2026",
-  "updated_at": "2026-12-24 02:09:09 UTC",
+  "date": "December 25, 2026",
+  "updated_at": "2026-12-25 02:03:00 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -351,13 +351,20 @@
           "name": "Channel Dive",
           "url": "https://www.channeldive.com",
           "lead_story": {
-            "title": "5 lessons from 1 year in the channel",
-            "link": "https://www.channeldive.com/news/5-lessons-from-1-year-in-the-channel-channelscaler/885999/",
-            "summary": "Understanding the customers is as important as knowing the technology.",
-            "image": "https://imgproxy.divecdn.com/FfUDwvaEYB-tv_IrZkZQzFdVcRAMyGtPAwQJHaM2LFw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk4ODg4OTQ3LmpwZw==.webp",
-            "date": "Wed, 23 Dec 2026 08:53:00 -0500"
+            "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
+            "link": "https://www.channeldive.com/news/neoclouds-grapple-with-debt-reliance-their-place-in-the-ai-ecosystem/886707/",
+            "summary": "The specialty compute providers \"will go through ups and downs as the AI market inevitably shakes out,\" according to a report from Bain & Co.",
+            "image": "https://imgproxy.divecdn.com/VeIIpH1h9Ms3OKfRTfpKVdk708jQXcZ5PHHUZds6ooQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMDc1Nzg3MDE2X0Ywc3lXQVkuanBn.webp",
+            "date": "Thu, 24 Dec 2026 07:00:00 -0500"
           },
           "top_stories": [
+            {
+              "title": "5 lessons from 1 year in the channel",
+              "link": "https://www.channeldive.com/news/5-lessons-from-1-year-in-the-channel-channelscaler/885999/",
+              "summary": "Understanding the customers is as important as knowing the technology.",
+              "image": "https://imgproxy.divecdn.com/FfUDwvaEYB-tv_IrZkZQzFdVcRAMyGtPAwQJHaM2LFw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk4ODg4OTQ3LmpwZw==.webp",
+              "date": "Wed, 23 Dec 2026 08:53:00 -0500"
+            },
             {
               "title": "AI saturated tech hiring in 2026",
               "link": "https://www.channeldive.com/news/ai-saturated-tech-hiring-in-2026/886640/",
@@ -385,13 +392,6 @@
               "summary": "The MSP aims to automate oversight of complex M365 environments and ease AI adoption efforts.",
               "image": "https://imgproxy.divecdn.com/FgrpOf2tYfJdze1tX7slgR5YG1VSvKeSgkEdnrhNUhY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzY2MjU3MTY0XzEuanBn.webp",
               "date": "Mon, 21 Dec 2026 16:09:03 -0500"
-            },
-            {
-              "title": "Neocloud Nebius plugs into Cloudflare security network",
-              "link": "https://www.channeldive.com/news/cloudflare-nebius-neocloud-integration-partner-program/886369/",
-              "summary": "The alliance aims to protect AI workflows. The benefits extend to partners.",
-              "image": "https://imgproxy.divecdn.com/UJrKjj90y4IbUWENXgjWfjF7-9yazwUBT0WJaNDb7SY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9OZWJpdXNfRGF0YV9jZW50ZXJfaW5fTWFudHNhbGFfRmlubGFuZF8yLkpQRw==.webp",
-              "date": "Mon, 21 Dec 2026 16:05:30 -0500"
             }
           ]
         }
@@ -707,7 +707,7 @@
             {
               "title": "How grocers navigated a challenging year in pharmacy sales",
               "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
-              "summary": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with financial setbacks in 2026.",
+              "summary": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with financial setbacks in 2026.",
               "image": "https://imgproxy.divecdn.com/uK1zIjYENQ3yYy9PG5chVLtdOXj-mfzEEkqwbKlST-U/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9naWFudC1mb29kLXBoYXJtYWN5LXNpbHZlci1zcHJpbmctbWQuanBn.webp",
               "date": "Wed, 23 Dec 2026 09:00:00 -0500"
             },
@@ -1243,6 +1243,13 @@
           },
           "top_stories": [
             {
+              "title": "5 top tips for leveraging AI in apartment operations from 2026",
+              "link": "https://www.multifamilydive.com/news/apartment-management-multifamily-investment-artificial-intelligence/886503/",
+              "summary": "Multifamily firms of all kinds have incorporated artificial intelligence into their platforms. Here are their best pieces of advice.",
+              "image": "https://imgproxy.divecdn.com/87lmC-ZBVtMxDUPnbs_XrcEXRQ5NLEwMfMobWh4q854/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTMwNzM5NDMyLmpwZw==.webp",
+              "date": "Mon, 21 Dec 2026 15:34:11 -0500"
+            },
+            {
               "title": "Senate confirms 3 senior HUD leaders",
               "link": "https://www.multifamilydive.com/news/senate-confirms-senior-hud-leaders/886483/",
               "summary": "Matt Jones will serve as assistant secretary for housing and FHA commissioner, while Irving Dennis is the new finance chief and Jeffrey Ledbetter is inspector general.",
@@ -1269,13 +1276,6 @@
               "summary": "Apartment prices fell 6.7% from a year ago last month, as cap rates rose 20 basis points.",
               "image": "https://imgproxy.divecdn.com/7ynEtJFhyv9SxHU_mjYKiHu4s17BxFUoOvqcETcMBvo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTM4ODk3OTY2XzEuanBn.webp",
               "date": "Fri, 18 Dec 2026 15:33:23 -0500"
-            },
-            {
-              "title": "Multifamily starts ticked up YOY in November",
-              "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
-              "summary": "However, single-family starts dropped year over year last month, weighed down by high mortgage rates and affordability concerns, per data from HUD and the U.S. Census Bureau.",
-              "image": "https://imgproxy.divecdn.com/-Igdg3rrIzB6PDdm6mqxQ3f1Ze1ePIg06BYGjSETByY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY3NjcxODA3X3BaUjZzWlkuanBn.webp",
-              "date": "Fri, 18 Dec 2026 11:47:00 -0500"
             }
           ]
         },
@@ -1336,13 +1336,34 @@
           "name": "Utility Dive",
           "url": "https://www.utilitydive.com",
           "lead_story": {
-            "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
-            "link": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-            "summary": "It\u2019s a key \u201cspeed to power\u201d lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-            "image": "https://imgproxy.divecdn.com/beXAVjM_WHVH6cXmxGW64gTDo5vSc1PqozItqCm6tK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTYxODUwODM0X0lLN2hJUkUuanBn.webp",
-            "date": "Wed, 23 Dec 2026 11:01:45 -0500"
+            "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+            "link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+            "summary": "One attorney called the proposal \u201chalf-baked.\u201d The National Electrical Manufacturers Association said \u201cit\u2019s clear the details will really matter\u201d in the final rule. The largest trade group for investor-owned utilities sa...",
+            "image": "https://imgproxy.divecdn.com/Jzty4be_wn0QCwQKrR33NPAf8d_9uld9-cu-hXVS9xo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyNDAyNTIwLmpwZw==.webp",
+            "date": "Thu, 24 Dec 2026 09:52:44 -0500"
           },
           "top_stories": [
+            {
+              "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+              "link": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+              "summary": "It\u2019s a key \u201cspeed to power\u201d lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+              "image": "https://imgproxy.divecdn.com/beXAVjM_WHVH6cXmxGW64gTDo5vSc1PqozItqCm6tK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTYxODUwODM0X0lLN2hJUkUuanBn.webp",
+              "date": "Wed, 23 Dec 2026 11:01:45 -0500"
+            },
+            {
+              "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+              "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+              "summary": "The announcement follows Texas regulators\u2019 approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+              "image": "https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp",
+              "date": "Wed, 23 Dec 2026 10:34:13 -0500"
+            },
+            {
+              "title": "PJM faces \u2018serious\u2019 16-GW reliability shortfall as capacity prices hit cap again",
+              "link": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+              "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+              "image": null,
+              "date": "Wed, 23 Dec 2026 07:50:43 -0500"
+            },
             {
               "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
               "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
@@ -1356,27 +1377,6 @@
               "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
               "image": "https://imgproxy.divecdn.com/eW2f05Y4rFI8BJk_5Aap23HcBQVuH6WT6DrxpUjW52M/g:nowe:0:255/c:3199:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS82STVBMzEwMGIuanBn.webp",
               "date": "Tue, 22 Dec 2026 12:21:21 -0500"
-            },
-            {
-              "title": "Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system",
-              "link": "https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/",
-              "summary": "The southeastern Virginia project will help Dominion meet its goal of procuring 4.5 GW of battery storage by 2039.",
-              "image": null,
-              "date": "Tue, 22 Dec 2026 11:48:45 -0500"
-            },
-            {
-              "title": "Texas approves Amazon-Vistra nuclear co-location deal",
-              "link": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
-              "summary": "Conditions on the deal require the data center to reduce load and Vistra to make its plant available to the Electric Reliability Council of Texas system during emergencies.",
-              "image": "https://imgproxy.divecdn.com/OvAxvYyxpCr0XCLRnXSKAJNZOmoaS-_tWN5j7bhl8Vw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMTgxMzAzXzEuanBn.webp",
-              "date": "Tue, 22 Dec 2026 11:17:09 -0500"
-            },
-            {
-              "title": "New DOE equipment rules could stymie grid buildout",
-              "link": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
-              "summary": "Restricting the use of foreign-made grid equipment could delay critical energy projects and drive power costs even higher, writes Andy Klump, executive in residence at Engine Ventures.",
-              "image": "https://imgproxy.divecdn.com/Tn7s6LuyF_w00uDbYkDIZpmj5R4GZabQkak5kswR7n4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NaWNoaWdhbl90cmFuc21pc3Npb25fMS5qcGc=.webp",
-              "date": "Tue, 22 Dec 2026 09:32:44 -0500"
             }
           ]
         },
@@ -1432,13 +1432,27 @@
           "name": "Waste Dive",
           "url": "https://www.wastedive.com",
           "lead_story": {
-            "title": "Fight over relocation assistance continues at Chiquita Canyon Landfill",
-            "link": "https://www.wastedive.com/news/fight-over-relocation-assistance-continues-at-chiquita-canyon-landfill/886719/",
-            "summary": "Residents living near Waste Connections\u2019 Chiquita Canyon Landfill in Los Angeles County largely evacuated after an eruption there last month. Sampling results have intesified the debate around relocation assistance.",
-            "image": "https://imgproxy.divecdn.com/wi6mKfVZv3qV4lDHS6Y7dDpqvtNpmYK9ex93S2gMZug/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jaGlxdWl0YS1jYW55b24tbGFuZGZpbGwtY2xlYW51cHMtaW4tbXktY29tbXVuaXR5XzMtMi5wbmc=.webp",
-            "date": "Wed, 23 Dec 2026 12:42:00 -0500"
+            "title": "California declares state of emergency at Chiquita Canyon Landfill",
+            "link": "https://www.wastedive.com/news/california-declares-state-of-emergency-at-chiquita-canyon-landfill/886778/",
+            "summary": "Gov. Gavin Newsom signed a declaration for the Waste Connections site with an ongoing elevated temperature event. The move expedites offsite leachate treatment plans and requires CalEPA to conduct a study on health effec...",
+            "image": null,
+            "date": "Thu, 24 Dec 2026 19:21:00 -0500"
           },
           "top_stories": [
+            {
+              "title": "Fight over relocation assistance continues at Chiquita Canyon Landfill",
+              "link": "https://www.wastedive.com/news/fight-over-relocation-assistance-continues-at-chiquita-canyon-landfill/886719/",
+              "summary": "Residents living near Waste Connections\u2019 Chiquita Canyon Landfill in Los Angeles County largely evacuated after an eruption there last month. Sampling results have intesified the debate around relocation assistance.",
+              "image": "https://imgproxy.divecdn.com/wi6mKfVZv3qV4lDHS6Y7dDpqvtNpmYK9ex93S2gMZug/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jaGlxdWl0YS1jYW55b24tbGFuZGZpbGwtY2xlYW51cHMtaW4tbXktY29tbXVuaXR5XzMtMi5wbmc=.webp",
+              "date": "Wed, 23 Dec 2026 12:42:00 -0500"
+            },
+            {
+              "title": "By the numbers: Recycling trends from 2026",
+              "link": "https://www.wastedive.com/news/by-the-numbers-recycling-trends-from-2026/886746/",
+              "summary": "This sampling of recycling data from the year shows how MRF operations, infrastructure investments, commodity fluctuations and market developments shaped 2026.",
+              "image": "https://imgproxy.divecdn.com/J2Q8_EiB4l3iVyyJzpakADQsab5YT5cIPi0RsbvHSCo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDkyNjY3ODQyLmpwZw==.webp",
+              "date": "Wed, 23 Dec 2026 12:04:53 -0500"
+            },
             {
               "title": "By the numbers: Waste and recycling highlights from 2026",
               "link": "https://www.wastedive.com/news/by-the-numbers-waste-and-recycling-highlights-from-2026/886676/",
@@ -1459,20 +1473,6 @@
               "summary": "Republic's Coffin Butte landfill faces water permit violations, while former DTG site Rocky Top faces new concerns over hazardous substance releases. Mississippi, California, Virginia and Florida also logged landfill upd...",
               "image": null,
               "date": "Tue, 22 Dec 2026 11:28:32 -0500"
-            },
-            {
-              "title": "Local zero waste programs gaining recognition in climate change policy",
-              "link": "https://www.wastedive.com/news/local-zero-waste-programs-gaining-recognition-in-climate-change-policy/876907/",
-              "summary": "COP31 featured waste reduction initiatives, many cities are connecting targets with net zero aspirations and local leaders are coordinating across the U.S. Yet inconsistent data methods and reporting make it hard to trac...",
-              "image": "https://imgproxy.divecdn.com/wl8xSzksAT50xRPbiE-5Zbbw42gS6k_YtaZ19clACl4/g:nowe:0:0/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yWDVQM0dELmpwZw==.webp",
-              "date": "Tue, 22 Dec 2026 08:18:00 -0500"
-            },
-            {
-              "title": "Investors advise composters to tighten financials as industry grows",
-              "link": "https://www.wastedive.com/news/investor-financial-advice-compost-capital-summit-growth/886427/",
-              "summary": "Clairvest and Laurel Mountain highlighted the attributes of a compost business that make it attractive to investors and the support that outside funding can provide during the Compost Capital Summit.",
-              "image": "https://imgproxy.divecdn.com/gh16u0PCYrq-KmJB1TCEW8UB83OcSi7K9nxNZX6zJjs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8ySEVUM0tZLmpwZw==.webp",
-              "date": "Mon, 21 Dec 2026 11:59:00 -0500"
             }
           ]
         },
