@@ -1,6 +1,6 @@
 {
-  "date": "December 25, 2026",
-  "updated_at": "2026-12-25 02:03:00 UTC",
+  "date": "December 26, 2026",
+  "updated_at": "2026-12-26 01:58:27 UTC",
   "total_stories": 210,
   "categories": [
     {
@@ -18,11 +18,25 @@
           },
           "top_stories": [
             {
+              "title": "Robinhood, Kraken parent inch toward charters as boom enters new year",
+              "link": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/",
+              "summary": "The OCC has received 59 charter applications since January 2025 and approved 30, but the land grab for licenses is by no means over.",
+              "image": "https://imgproxy.divecdn.com/D1pkIkGXS1SPgqwIHLI1t4hchA3y2lnP9r_FQALufZ0/g:nowe:7:0/c:1016:574/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA4NzQ5MjEzLmpwZw==.webp",
+              "date": "Wed, 23 Dec 2026 12:43:54 -0500"
+            },
+            {
               "title": "Wisconsin bank lays out 4-year succession plan",
               "link": "https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/",
               "summary": "The move \u201creflects the Board's commitment to long-term succession planning\u201d and maintaining \u201cleadership continuity,\u201d $7.5 billion-asset Bank First said last week.",
               "image": "https://imgproxy.divecdn.com/lvl4y1QhYV5UPaNYlgJbLbKS_Kwtie8IvrHXHV2jtvE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XaXNjb25zaW5fU3RhdGVfQ2FwaXRvbF9kb21lXy1fU3RvY2tfaW1hZ2UuanBn.webp",
               "date": "Wed, 23 Dec 2026 12:14:35 -0500"
+            },
+            {
+              "title": "MoneyGram fined $5M over cyberattack",
+              "link": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+              "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
+              "image": "https://imgproxy.divecdn.com/Wi0cUWf_DpQ_TtuUtvrKfiC8RSch1sQT8vwGD3zJeOw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzUzNTg5MzM0LmpwZw==.webp",
+              "date": "Wed, 23 Dec 2026 11:25:46 -0500"
             },
             {
               "title": "Minnesota credit union to expand Milwaukee-area presence",
@@ -37,20 +51,6 @@
               "summary": "If an issuer fails, \u201cit\u2019s going to be a mess,\u201d a Bank Policy Institute executive told the Brookings Institution. \u201cI don\u2019t think it\u2019s going to look anything like stablecoin holders instantly getting their money back.\u201d",
               "image": "https://imgproxy.divecdn.com/kcVQGftKrzpsYIPcplJQy31YGzfev13W_AgJjBxqtv8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI1ODU4NDEyLmpwZw==.webp",
               "date": "Wed, 23 Dec 2026 08:31:21 -0500"
-            },
-            {
-              "title": "A bank exec who\u2019s also a Super Bowl champion",
-              "link": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-super-bowl-champion/886590/",
-              "summary": "Tory Nixon won the National Football League\u2019s biggest game. Now, he calls winning commercial business for Columbia Bank \u201cas good as it gets.\u201d",
-              "image": "https://imgproxy.divecdn.com/lXXTr1kAKynHyacKXw5bokVx6na1R1sk1IyNfDKromw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mb290YmFsbF9nZW5lcmljLmpwZw==.webp",
-              "date": "Tue, 22 Dec 2026 12:00:31 -0500"
-            },
-            {
-              "title": "Stripe\u2019s Bridge lands bank charter",
-              "link": "https://www.bankingdive.com/news/stripes-bridge-lands-bank-charter/886595/",
-              "summary": "The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency this week.",
-              "image": "https://imgproxy.divecdn.com/RT07WoYyaf6ocIPcIPF3b0ZtbFLoz7v8PRFelN-C4WE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgzNTM4MzYzXzEuanBn.webp",
-              "date": "Tue, 22 Dec 2026 10:33:00 -0500"
             }
           ]
         },
@@ -550,7 +550,7 @@
           "lead_story": {
             "title": "10 most read stories on PharmaVoice in 2026",
             "link": "https://www.pharmavoice.com/news/10-most-read-stories-on-pharmavoice-in-2026/886637/",
-            "summary": "Eli Lilly soared, competition from China intensified, FDA staffing issues persisted \u2014 and other trends that caught readers\u2019 attention this year.",
+            "summary": "Eli Lilly soared, competition from China intensified, FDA staffing issues persisted \u2014 and the other issues and companies that caught readers\u2019 attention this year.",
             "image": "https://imgproxy.divecdn.com/aTnd1vT6XLFer9wPwXLQWLcE6rswa37x5J7_skuyaQw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjcxNDEyMjA2LmpwZw==.webp",
             "date": "Wed, 23 Dec 2026 09:38:56 -0500"
           },
@@ -659,7 +659,7 @@
             {
               "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
               "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
-              "summary": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+              "summary": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
               "image": "https://imgproxy.divecdn.com/RbhDSPRhHf-2X1AXfREODrjwGJHjUGg1-KY1Y82pENU/g:nowe:0:107/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00ODIzMzgwMDIuanBn.webp",
               "date": "Tue, 22 Dec 2026 15:19:00 -0500"
             },
@@ -707,7 +707,7 @@
             {
               "title": "How grocers navigated a challenging year in pharmacy sales",
               "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
-              "summary": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with financial setbacks in 2026.",
+              "summary": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with financial setbacks in 2026.",
               "image": "https://imgproxy.divecdn.com/uK1zIjYENQ3yYy9PG5chVLtdOXj-mfzEEkqwbKlST-U/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9naWFudC1mb29kLXBoYXJtYWN5LXNpbHZlci1zcHJpbmctbWQuanBn.webp",
               "date": "Wed, 23 Dec 2026 09:00:00 -0500"
             },
@@ -1243,13 +1243,6 @@
           },
           "top_stories": [
             {
-              "title": "5 top tips for leveraging AI in apartment operations from 2026",
-              "link": "https://www.multifamilydive.com/news/apartment-management-multifamily-investment-artificial-intelligence/886503/",
-              "summary": "Multifamily firms of all kinds have incorporated artificial intelligence into their platforms. Here are their best pieces of advice.",
-              "image": "https://imgproxy.divecdn.com/87lmC-ZBVtMxDUPnbs_XrcEXRQ5NLEwMfMobWh4q854/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTMwNzM5NDMyLmpwZw==.webp",
-              "date": "Mon, 21 Dec 2026 15:34:11 -0500"
-            },
-            {
               "title": "Senate confirms 3 senior HUD leaders",
               "link": "https://www.multifamilydive.com/news/senate-confirms-senior-hud-leaders/886483/",
               "summary": "Matt Jones will serve as assistant secretary for housing and FHA commissioner, while Irving Dennis is the new finance chief and Jeffrey Ledbetter is inspector general.",
@@ -1276,6 +1269,13 @@
               "summary": "Apartment prices fell 6.7% from a year ago last month, as cap rates rose 20 basis points.",
               "image": "https://imgproxy.divecdn.com/7ynEtJFhyv9SxHU_mjYKiHu4s17BxFUoOvqcETcMBvo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTM4ODk3OTY2XzEuanBn.webp",
               "date": "Fri, 18 Dec 2026 15:33:23 -0500"
+            },
+            {
+              "title": "Multifamily starts ticked up YOY in November",
+              "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
+              "summary": "However, single-family starts dropped year over year last month, weighed down by high mortgage rates and affordability concerns, per data from HUD and the U.S. Census Bureau.",
+              "image": "https://imgproxy.divecdn.com/-Igdg3rrIzB6PDdm6mqxQ3f1Ze1ePIg06BYGjSETByY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY3NjcxODA3X3BaUjZzWlkuanBn.webp",
+              "date": "Fri, 18 Dec 2026 11:47:00 -0500"
             }
           ]
         },
@@ -1634,7 +1634,7 @@
             {
               "title": "Meta adds more data to help connect ads to conversions",
               "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
-              "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
+              "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
               "image": null,
               "date": "Tue, 22 Dec 2026 17:05:57 -0500"
             },
@@ -1646,9 +1646,9 @@
               "date": "Tue, 22 Dec 2026 16:30:25 -0500"
             },
             {
-              "title": "Meta introduces whitepaper series exploring AI for marketers",
+              "title": "Meta introduces white paper series exploring AI for marketers",
               "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
-              "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
+              "summary": "The first paper in the \u201cFrom Output to Outcome\u201d series looks at Meta\u2019s approach to artificial intelligence development as it relates to marketing science.",
               "image": null,
               "date": "Tue, 22 Dec 2026 16:22:25 -0500"
             },
